@@ -22,4 +22,4 @@ I find the bottleneck in a business process, build the first working prototype m
 
 ### Links
 
-[Portfolio](https://munthhashoaib.com) · LinkedIn: TODO add URL
+[Portfolio](https://munthhashoaib.com) · [LinkedIn](https://www.linkedin.com/in/munthha-shoaib-76953a1bb/)
