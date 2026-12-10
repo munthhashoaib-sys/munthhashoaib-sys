@@ -14,11 +14,11 @@ I find the bottleneck in a business process, build the first working prototype m
 
 **[BANTify](https://github.com/munthhashoaib-sys/bantify)**: turns sales call transcripts into reviewed Salesforce opportunity records, with an AI judge and a human approval step. [Live demo](https://bantify.onrender.com) · [Case study](https://munthhashoaib.com/projects/bantify.html)
 
-### More work on my portfolio
+### n8n automations
 
-- [Customer Support Agent](https://munthhashoaib.com/projects/n8n-customer-support-agent.html)
-- [Human in the Loop Automation](https://munthhashoaib.com/projects/email-auto-responder.html)
-- [LLM as a Judge Automation](https://munthhashoaib.com/projects/llm-as-a-judge-automation.html)
+- **[Customer Support Agent](https://github.com/munthhashoaib-sys/customer-support-agent)**: triages support requests by tone and issue type, with a human check on billing. [Case study](https://munthhashoaib.com/projects/n8n-customer-support-agent.html)
+- **[Human in the Loop Automation](https://github.com/munthhashoaib-sys/human-in-the-loop-automation)**: AI drafts email replies, a person approves or rejects each one, and feedback shapes the next draft. [Case study](https://munthhashoaib.com/projects/email-auto-responder.html)
+- **[LLM as a Judge Automation](https://github.com/munthhashoaib-sys/llm-as-a-judge-automation)**: a second AI scores each draft against a rubric and only passing drafts are sent. [Case study](https://munthhashoaib.com/projects/llm-as-a-judge-automation.html)
 
 ### Links
 
